@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090909">
+    <title>Zerox Club | Unleash Your Power</title>
+    <link rel="stylesheet" href="club.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="#home" class="logo"><span>Z</span>EROX<span class="logo-dot">.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+
+    <nav id="navMenu">
+        <a href="#home">HOME</a>
+        <a href="#sports">SPORTS</a>
+        <a href="#about">ABOUT</a>
+        <a href="#plans">PLANS</a>
+        <a href="#contact">CONTACT</a>
+        <a href="https://wa.me/201006217906" target="_blank" rel="noopener noreferrer" class="nav-btn">JOIN NOW ↗</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="eyebrow"><span class="live-dot"></span> YOUR NEXT LEVEL STARTS HERE</div>
+            <h1>BUILT BY<br>DISCIPLINE.<br><span>DEFINED BY POWER.</span></h1>
+            <p>Train harder. Move smarter. Become the strongest version of yourself at Zerox Club.</p>
+            <div class="hero-actions">
+                <a href="#sports" class="main-btn">EXPLORE SPORTS <span>↗</span></a>
+                <a href="#about" class="text-btn">DISCOVER ZEROX <span>→</span></a>
+            </div>
+            <div class="hero-mini-stats">
+                <div><strong>20+</strong><small>SPORTS</small></div>
+                <div><strong>100%</strong><small>YOUR POTENTIAL</small></div>
+                <div><strong>01</strong><small>YOUR NEW START</small></div>
+            </div>
+        </div>
+        <div class="hero-side-text">NO EXCUSES — JUST RESULTS</div>
+        <div class="hero-bottom">ZEROX CLUB <span>●</span> TRAIN WITH PURPOSE</div>
+    </section>
+
+    <section class="ticker">
+        <div class="ticker-track">
+            <span>STRENGTH</span> ✦ <span>DISCIPLINE</span> ✦ <span>PERFORMANCE</span> ✦
+            <span>NO LIMITS</span> ✦ <span>STRENGTH</span> ✦ <span>DISCIPLINE</span> ✦
+            <span>PERFORMANCE</span> ✦ <span>NO LIMITS</span> ✦
+        </div>
+    </section>
+
+    <section class="section sports-section" id="sports">
+        <div class="section-heading">
+            <div>
+                <div class="eyebrow">FIND YOUR DISCIPLINE</div>
+                <h2>CHOOSE YOUR <span>BATTLEFIELD.</span></h2>
+                <p>From combat sports to team games, find the sport that pushes you forward.</p>
+            </div>
+            <div class="sport-counter"><strong>20</strong><span>SPORTS<br>TO EXPLORE</span></div>
+        </div>
+
+        <div class="sports-tools">
+            <input type="search" id="sportSearch" placeholder="Search for a sport..." aria-label="Search sports">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">ALL SPORTS</button>
+                <button class="filter-btn" data-filter="combat">COMBAT</button>
+                <button class="filter-btn" data-filter="fitness">FITNESS</button>
+                <button class="filter-btn" data-filter="team">TEAM SPORTS</button>
+                <button class="filter-btn" data-filter="individual">INDIVIDUAL</button>
+            </div>
+        </div>
+
+        <div class="sports-grid" id="sportsGrid">
+            <article class="sport-card" data-category="combat">
+                <div class="sport-number">01</div><div class="sport-icon">🥊</div>
+                <div class="sport-info"><span>COMBAT</span><h3>BOXING</h3>
+                <p>Build speed, power, focus, and confidence.</p><a href="#contact">EXPLORE SPORT ↗</a></div>
+            </article>
+            <article class="sport-card" data-category="combat">
+                <div class="sport-number">02</div><div class="sport-icon">🥋</div>
+                <div class="sport-info"><span>COMBAT</span><h3>KICKBOXING</h3>
+                <p>Combine powerful kicks, punches, and endurance.</p><a href="#contact">EXPLORE SPORT ↗</a></div>
+            </article>
+            <article class="sport-card" data-category="combat">
+                <div class="sport-number">03</div><div class="sport-icon">🥋</div>
+                <div class="sport-info"><span>COMBAT</span><h3>KARATE</h3>
+                <p>Master technique, balance, respect, and control.</p><a href="#contact">EXPLORE SPORT ↗</a></div>
+            </article>
+            <article class="sport-card" data-category="combat">
+                <div class="sport-number">04</div><div class="sport-icon">🥋</div>
+                <div class="sport-info"><span>COMBAT</span><h3>TAEKWONDO</h3>
+                <p>Improve agility, flexibility, and striking skills.</p><a href="#contact">EXPLORE SPORT ↗</a></div>
+            </article>
+            <article class="sport-card" data-category="fitness">
+                <div class="sport-number">05</div><div class="sport-icon">🏋️</div>
+                <div class="sport-info"><span>STRENGTH</span><h3>BODYBUILDING</h3>
+                <p>Build muscle, strength, and a stronger physique.</p><a href="#contact">EXPLORE SPORT ↗</a></div>
+            </article>
+            <article class="sport-card" data-category="fitness">
+                <div class="sport-number">06</div><div class="sport-icon">💪</div>
+                <div class="sport-info"><span>FITNESS</span><h3>FITNESS</h3>
+                <p>Improve your strength, energy, and daily performance.</p><a href="#contact">EXPLORE SPORT ↗</a></div>
+            </article>
+            <article class="sport-card" data-category="team">
+                <div class="sport-number">07</div><div class="sport-icon">⚽</div>
+                <div class="sport-info"><span>TEAM SPORT</span><h3>FOOTBALL</h3>
+                <p>Improve your speed, teamwork, and football skills.</p><a href="#contact">EXPLORE SPORT ↗</a></div>
+            </article>
+            <article class="sport-card" data-category="team">
+                <div class="sport-number">08</div><div class="sport-icon">🏀</div>
+                <div class="sport-info"><span>TEAM SPORT</span><h3>BASKETBALL</h3>
+                <p>Develop coordination, speed, and court awareness.</p><a href="#contact">EXPLORE SPORT ↗</a></div>
+            </article>
+            <article class="sport-card" data-category="team">
+                <div class="sport-number">09</div><div class="sport-icon">🏐</div>
+                <div class="sport-info"><span>TEAM SPORT</span><h3>VOLLEYBALL</h3>
+                <p>Jump higher, react faster, and play as one team.</p><a href="#contact">EXPLORE SPORT ↗</a></div>
+            </article>
+            <article class="sport-card" data-category="individual">
+                <div class="sport-number">10</div><div class="sport-icon">🎾</div>
+                <div class="sport-info"><span>RACKET SPORT</span><h3>TENNIS</h3>
+                <p>Sharpen your reaction time and precision.</p><a href="#contact">EXPLORE SPORT ↗</a></div>
+            </article>
+            <article class="sport-card" data-category="individual">
+                <div class="sport-number">11</div><div class="sport-icon">🏊</div>
+                <div class="sport-info"><span>WATER SPORT</span><h3>SWIMMING</h3>
+                <p>Build endurance and improve full-body fitness.</p><a href="#contact">EXPLORE SPORT ↗</a></div>
+            </article>
+            <article class="sport-card" data-category="individual">
+                <div class="sport-number">12</div><div class="sport-icon">🚴</div>
+                <div class="sport-info"><span>ENDURANCE</span><h3>CYCLING</h3>
+                <p>Boost stamina and challenge your limits.</p><a href="#contact">EXPLORE SPORT ↗</a></div>
+            </article>
+            <article class="sport-card" data-category="individual">
+                <div class="sport-number">13</div><div class="sport-icon">🤸</div>
+                <div class="sport-info"><span>MOVEMENT</span><h3>GYMNASTICS</h3>
+                <p>Develop balance, flexibility, and body control.</p><a href="#contact">EXPLORE SPORT ↗</a></div>
+            </article>
+            <article class="sport-card" data-category="individual">
+                <div class="sport-number">14</div><div class="sport-icon">🏃</div>
+                <div class="sport-info"><span>ENDURANCE</span><h3>ATHLETICS</h3>
+                <p>Improve running, jumping, speed, and stamina.</p><a href="#contact">EXPLORE SPORT ↗</a></div>
+            </article>
+            <article class="sport-card" data-category="combat">
+                <div class="sport-number">15</div><div class="sport-icon">🤼</div>
+                <div class="sport-info"><span>COMBAT</span><h3>WRESTLING</h3>
+                <p>Train strength, balance, and tactical thinking.</p><a href="#contact">EXPLORE SPORT ↗</a></div>
+            </article>
+            <article class="sport-card" data-category="combat">
+                <div class="sport-number">16</div><div class="sport-icon">🥋</div>
+                <div class="sport-info"><span>COMBAT</span><h3>JUDO</h3>
+                <p>Learn throws, control, and disciplined movement.</p><a href="#contact">EXPLORE SPORT ↗</a></div>
+            </article>
+            <article class="sport-card" data-category="individual">
+                <div class="sport-number">17</div><div class="sport-icon">🏸</div>
+                <div class="sport-info"><span>RACKET SPORT</span><h3>BADMINTON</h3>
+                <p>Challenge your reflexes and court movement.</p><a href="#contact">EXPLORE SPORT ↗</a></div>
+            </article>
+            <article class="sport-card" data-category="individual">
+                <div class="sport-number">18</div><div class="sport-icon">🏓</div>
+                <div class="sport-info"><span>RACKET SPORT</span><h3>TABLE TENNIS</h3>
+                <p>Train precision, concentration, and quick reactions.</p><a href="#contact">EXPLORE SPORT ↗</a></div>
+            </article>
+            <article class="sport-card" data-category="fitness">
+                <div class="sport-number">19</div><div class="sport-icon">🧘</div>
+                <div class="sport-info"><span>WELLNESS</span><h3>YOGA</h3>
+                <p>Improve flexibility, balance, and mental focus.</p><a href="#contact">EXPLORE SPORT ↗</a></div>
+            </article>
+            <article class="sport-card" data-category="combat">
+                <div class="sport-number">20</div><div class="sport-icon">🥊</div>
+                <div class="sport-info"><span>COMBAT</span><h3>MMA</h3>
+                <p>Explore mixed martial arts and all-around conditioning.</p><a href="#contact">EXPLORE SPORT ↗</a></div>
+            </article>
+        </div>
+        <p id="noResults" class="no-results" hidden>No sports found. Try another search.</p>
+    </section>
+
+    <section class="stats-section">
+        <div class="stats-item"><strong>20<span>+</span></strong><p>SPORTS TO EXPLORE</p></div>
+        <div class="stats-item"><strong>01</strong><p>GOAL: YOUR PROGRESS</p></div>
+        <div class="stats-item"><strong>∞</strong><p>POTENTIAL TO UNLOCK</p></div>
+    </section>
+
+    <section class="about-section section" id="about">
+        <div class="about-visual">
+            <div class="about-big-z">Z</div>
+            <div class="about-stamp">ZEROX<br>NO LIMITS</div>
+            <div class="about-caption">MORE THAN A CLUB. A MINDSET.</div>
+        </div>
+        <div class="about-content">
+            <div class="eyebrow">THE ZEROX MINDSET</div>
+            <h2>YOUR ONLY<br>COMPETITION IS<br><span>WHO YOU WERE.</span></h2>
+            <p>Zerox Club is built around the idea that progress comes from consistency, commitment, and the courage to keep going.</p>
+            <div class="feature"><span>01</span><div><h3>TRAIN WITH PURPOSE</h3><p>Set goals and work toward them one session at a time.</p></div></div>
+            <div class="feature"><span>02</span><div><h3>BUILD YOUR DISCIPLINE</h3><p>Develop habits that support your performance and growth.</p></div></div>
+            <div class="feature"><span>03</span><div><h3>OWN YOUR PROGRESS</h3><p>Focus on improvement, celebrate milestones, and keep moving.</p></div></div>
+            <a href="#contact" class="main-btn">START YOUR JOURNEY ↗</a>
+        </div>
+    </section>
+
+    <section class="plans-section section" id="plans">
+        <div class="section-heading centered">
+            <div class="eyebrow">YOUR JOURNEY. YOUR CHOICE.</div>
+            <h2>MAKE YOUR <span>MOVE.</span></h2>
+            <p>Get in touch to discover the right training option for you.</p>
+        </div>
+        <div class="plans-grid">
+            <article class="plan-card">
+                <span class="plan-tag">GET STARTED</span>
+                <h3>STARTER</h3>
+                <p class="plan-description">Take the first step toward your fitness goals.</p>
+                <ul><li>✓ Explore available sports</li><li>✓ Ask about training sessions</li><li>✓ Find a suitable program</li></ul>
+                <a href="https://wa.me/201006217906?text=Hi%20Zerox%20Club%2C%20I%20want%20to%20know%20about%20the%20Starter%20option." target="_blank" rel="noopener noreferrer" class="plan-btn">ASK ABOUT STARTER ↗</a>
+            </article>
+            <article class="plan-card featured">
+                <span class="plan-tag">LEVEL UP</span>
+                <div class="popular-label">FEATURED</div>
+                <h3>PERFORMANCE</h3>
+                <p class="plan-description">Build consistency and work toward your next level.</p>
+                <ul><li>✓ Discuss your training goals</li><li>✓ Explore suitable sports</li><li>✓ Ask about available coaching</li></ul>
+                <a href="https://wa.me/201006217906?text=Hi%20Zerox%20Club%2C%20tell%20me%20about%20the%20Performance%20option." target="_blank" rel="noopener noreferrer" class="plan-btn">EXPLORE PERFORMANCE ↗</a>
+            </article>
+            <article class="plan-card">
+                <span class="plan-tag">GO FURTHER</span>
+                <h3>ELITE</h3>
+                <p class="plan-description">Talk with the club about more focused training.</p>
+                <ul><li>✓ Discuss advanced goals</li><li>✓ Ask about coaching options</li><li>✓ Plan your next steps</li></ul>
+                <a href="https://wa.me/201006217906?text=Hi%20Zerox%20Club%2C%20I%20want%20to%20ask%20about%20the%20Elite%20option." target="_blank" rel="noopener noreferrer" class="plan-btn">ASK ABOUT ELITE ↗</a>
+            </article>
+        </div>
+        <p class="plans-note">Training options and prices must be confirmed directly with the club.</p>
+    </section>
+
+    <section class="cta-section">
+        <div class="eyebrow">YOUR NEXT CHAPTER STARTS NOW</div>
+        <h2>STOP WAITING.<br><span>START TRAINING.</span></h2>
+        <a href="https://wa.me/201006217906" target="_blank" rel="noopener noreferrer" class="main-btn">TALK TO ZEROX ↗</a>
+    </section>
+
+    <section class="contact-section section" id="contact">
+        <div class="contact-copy">
+            <div class="eyebrow">LET'S GET YOU MOVING</div>
+            <h2>READY TO<br><span>JOIN THE MOVEMENT?</span></h2>
+            <p>Ask us about sports, training options, and how to get started.</p>
+        </div>
+        <div class="contact-box">
+            <div class="contact-row"><span>WHATSAPP</span><a href="https://wa.me/201006217906" target="_blank" rel="noopener noreferrer">010 0621 7906 ↗</a></div>
+            <div class="contact-row"><span>CLUB</span><strong>ZEROX CLUB</strong></div>
+            <a class="main-btn full-btn" href="https://wa.me/201006217906?text=Hi%20Zerox%20Club%2C%20I%27m%20interested%20in%20joining." target="_blank" rel="noopener noreferrer">MESSAGE US ON WHATSAPP ↗</a>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <a href="#home" class="logo"><span>Z</span>EROX<span class="logo-dot">.</span></a>
+    <p>BUILT BY DISCIPLINE. DEFINED BY POWER.</p>
+    <div class="footer-links"><a href="#sports">SPORTS</a><a href="#about">ABOUT</a><a href="#plans">PLANS</a><a href="#contact">CONTACT</a></div>
+    <div class="copyright">© 2026 ZEROX CLUB. ALL RIGHTS RESERVED.</div>
+</footer>
+
+<a href="https://wa.me/201006217906" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Contact us on WhatsApp">✆</a>
+
+<script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navMenu = document.getElementById("navMenu");
+
+    menuToggle.addEventListener("click", () => {
+        navMenu.classList.toggle("open");
+        menuToggle.textContent = navMenu.classList.contains("open") ? "✕" : "☰";
+    });
+
+    navMenu.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => {
+            navMenu.classList.remove("open");
+            menuToggle.textContent = "☰";
+        });
+    });
+
+    const searchInput = document.getElementById("sportSearch");
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const sportCards = document.querySelectorAll(".sport-card");
+    const noResults = document.getElementById("noResults");
+    let activeFilter = "all";
+
+    function filterSports() {
+        const query = searchInput.value.toLowerCase().trim();
+        let visibleCount = 0;
+
+        sportCards.forEach(card => {
+            const matchesCategory = activeFilter === "all" ||
+                card.dataset.category === activeFilter;
+            const matchesSearch = card.textContent.toLowerCase().includes(query);
+            const show = matchesCategory && matchesSearch;
+
+            card.hidden = !show;
+            if (show) visibleCount++;
+        });
+
+        noResults.hidden = visibleCount > 0;
+    }
+
+    filterButtons.forEach(button => {
+        button.addEventListener("click", () => {
+            filterButtons.forEach(item => item.classList.remove("active"));
+            button.classList.add("active");
+            activeFilter = button.dataset.filter;
+            filterSports();
+        });
+    });
+
+    searchInput.addEventListener("input", filterSports);
+</script>
+
+</body>
+</html>
