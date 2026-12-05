@@ -1,5 +1,9 @@
 # Zerox-Club
 
+![Zerox-Club live site](https://github.com/user-attachments/assets/ae030f75-d5d4-4cd3-b054-3bef6fbb0a0b)
+
+**Live demo:** https://zerox-club.vercel.app
+
 A Django club management system for a sports club. It stores members, coaches, sports, subscriptions and bookings, and exposes read-only JSON endpoints for each. The repo also has a static landing page for the club in `Frontend/`.
 
 ## Stack
